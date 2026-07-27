@@ -2,7 +2,7 @@
 SPHINXOPTS    =
 SPHINXBUILD   = sphinx-build
 SPHINXPROJ    = DocumentationSystem
-SOURCEDIR     = .
+SOURCEDIR     = source
 BUILDDIR      = _build
 
 VENV = env/bin/activate
@@ -29,26 +29,26 @@ clean:
 	-rm -rf _build/*
 
 run:
-	. $(VENV); sphinx-autobuild $(ALLSPHINXOPTS) --ignore ".git/*" --ignore "*.scss" . -b dirhtml -a _build/html --host 0.0.0.0 --port $(PORT)
+	. $(VENV); sphinx-autobuild $(ALLSPHINXOPTS) --ignore ".git/*" --ignore "*.scss" source -b dirhtml -a _build/html --host 0.0.0.0 --port $(PORT)
 
 test:
-	. $(VENV); $(SPHINXBUILD) -b html . _build/html
+	. $(VENV); $(SPHINXBUILD) -b html source _build/html
 
 html:
-	. $(VENV); $(SPHINXBUILD) -b dirhtml . _build/html
+	. $(VENV); $(SPHINXBUILD) -b dirhtml source _build/html
 
 pdf:
-	. $(VENV); $(SPHINXBUILD) -b pdf $(ALLSPHINXOPTS) . _build/pdf
+	. $(VENV); $(SPHINXBUILD) -b pdf $(ALLSPHINXOPTS) source _build/pdf
 	@echo
 	@echo "Build finished. The PDF files are in _build/pdf."
 
 rinoh:
-	. $(VENV); $(SPHINXBUILD) -b rinoh . _build/rinoh
+	. $(VENV); $(SPHINXBUILD) -b rinoh source _build/rinoh
 	@echo
 	@echo "Build finished. The PDF files are in _build/rinoh."
 
 spelling:
-	. $(VENV); $(SPHINXBUILD) -b spelling $(ALLSPHINXOPTS) . _build/spelling
+	. $(VENV); $(SPHINXBUILD) -b spelling $(ALLSPHINXOPTS) source _build/spelling
 	@echo
 	@echo "Check finished. Wrong words can be found in " \
 		"_build/spelling/output.txt."
