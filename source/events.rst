@@ -3,22 +3,27 @@ Events
 
 ..  rubric:: Conference talks, workshops, etc.
 
+2026
+----
 
-Forthcoming
------------
+* `PyCon/UbuCon Cameroon <https://pycon.pythoncameroon.org/2026/en>`__, Yaoundé, September; talk: *Career success, and the next 10 years*
+* `DjangoCon Europe <https://2026.djangocon.eu>`__, Athens, April; keynote: *Body of knowledge*; workshop: *Understanding the employer's perspective when you apply for a job*
+* `PyCon Namibia <https://na.pycon.org/reports/2026/>`__, Windhoek, February; talk: *Your future, starting today*; workshop: *Physical computing with Python and BBC micro:bit*
+
+
 
 2025
-~~~~
+----
 
-* `PyGrunn <https://pygrunn.org>`__, Groningen, May; keynote
+* `PyCon Netherlands <https://pycon-nl.org>`__, Utrecht, October; workshop: *Measuring and elevating quality in engineering practice*
+* `PyCon UK <https://2025.pyconuk.org>`__, Manchester, September; workshop: *How to measure and elevate quality in engineering practice*
+* `DjangoCon Africa <https://2025.djangocon.africa>`__, Arusha, August; talk: *Success in software as a pan-African project*; workshop: *Software industry career success workshop*
+* `PyGrunn <https://pygrunn.org>`__, Groningen, May; keynote: *Homo Ludens, Python and play*
 * `DjangoCon Europe <https://2025.djangocon.eu>`__, Dublin, April; workshop: *Measuring and elevating quality in engineering practice*
 * :ref:`Workshops: Diátaxis and documentation success <workshops-april-2025>` (online), for open knowledge projects
 
-Recent
-------
-
 2024
-~~~~
+----
 
 * `Ubuntu Summit <https://ubuntu.com/summit>`__, Den Haag, November; talk: *I am a developer!*
 * `PyCon Netherlands <https://pycon-nl.org>`__, Utrecht, October; talk: *The attentive programmer*
@@ -29,7 +34,7 @@ Recent
 
 
 2023
-~~~~
+----
 
 * `DjangoCon Africa <https://2023.djangocon.africa>`__, Zanzibar, November; talk: *All that jazz*
 * `DjangoCon US <https://2023.djangocon.us>`__, Durham NC, October; talk: *The programmer's imagination*
@@ -44,7 +49,7 @@ Recent
 
 
 2022
-~~~~
+----
 
 * `Ubuntu Summit <https://events.canonical.com/event/2/>`_, Prague, November; workshop: *Introduction to
   Diátaxis*, workshop: *Build a BrachioGraph*
