@@ -106,5 +106,4 @@ or providing training to contributors.
 
 Some examples: `Python <https://python.org>`_, `Django <https://djangoproject.com/>`_, `pytest
 <https://pytest.org/>`_, `django CMS <https://djang-cms.org/>`_, `BeeWare <https://beeware.org/>`_,
-`Wagtail <https://wagtail.org>`_. At the time of writing, I'm working with `Rinohtype
-<https://www.mos6581.org/rinohtype/master/>`_.
+`Wagtail <https://wagtail.org>`_.

@@ -29,7 +29,7 @@ html_sidebars = {
 
 html_theme_options = {
     "sidebar_hide_name": True,
-    "top_of_page_button": None,
+    "top_of_page_buttons": [],
 }
 
 html_static_path = ['../_static']
