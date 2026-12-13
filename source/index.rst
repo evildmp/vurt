@@ -1,9 +1,10 @@
-Daniele Procida
-================================
-
 ..  image:: /images/danieleprocida.jpg
     :alt:
     :class: floated
+
+Daniele Procida
+================================
+
 
 I'm Daniele.
 
@@ -15,17 +16,17 @@ I live in Cardiff, UK and Leiden, NL.
 Work
 ----
 
-I'm a Director of Engineering, and Head of Documentation at `Canonical <https://canonical.com/>`_ (since 2021).
+I've been a Director of Engineering, and Head of Documentation at `Canonical <https://canonical.com/>`_ since 2021.
 
 I build practice, capacity, skills and methods to lead our 70+ engineering teams produce
 world-class software documentation by default. It's a long-term transformation project that pays
 attention to every aspect of documentation.
 
-..  admonition:: Work with me at Canonical
+I have hired more than 40 fully-remote Technical Authors, with dozens more still to be hired. They work in engineering and other teams across the company. Take a look at our `Technical Author job description <https://canonical.com/careers/3798310/technical-author-roles-at-canonical>`_ for more.
 
-    I have hired more than 40 fully-remote Technical Authors, with dozens more still to be hired. They work in engineering and other teams across the company. Take a look at our `Technical Author job description
-    <https://canonical.com/careers/3798310/technical-author-ubuntu-and-canonical-products-remote>`_ for more.
+..  admonition:: I am leaving Canonical soon
 
+    31st December 2026 will be my last day; :doc:`articles/leaving-canonical`.
 
 Open-source software
 --------------------
@@ -37,8 +38,7 @@ I've made various contributions to software projects of one kind or another, inc
 `django CMS <https://django-cms.org>`_ (core developer since 2011), `pytest <https://pytest.org>`_
 - and various others in the Python ecosystem.
 
-Since 2014, I've been involved in the organisation of 20 or so open-source software conferences,
-in Europe and Africa (and I've spoken and delivered workshops at even more).
+Since 2014, I've been involved in the organisation of dozens of open-source software conferences, in Europe and Africa (and I've spoken and delivered workshops at even more).
 
 
 Contact me

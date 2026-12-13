@@ -2,6 +2,7 @@
 Articles
 ================================
 
+
 On applying for jobs
 ====================
 
@@ -42,6 +43,7 @@ Other topics
 ..  toctree::
     :titlesonly:
 
+    leaving-canonical
     my-favourite-german-word
     on-teaching
     Find your way into open-source software <becoming-a-contributor>

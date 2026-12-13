@@ -177,15 +177,15 @@ from 26 countries, for a five-day event.
         ..  figure:: /images/pyconafrica3.jpg
             :alt:
 
-After COVID
------------
 
-COVID-19 took a lot of the wind out of the sails of African Python events. PyCon Africa 2020 was
-held online, and then the event was paused. 
 
-National events have restarted; `PyCon Kenya 2022 <https://www.pyconke.org>`_ in May that year was the first African Python event since
-the pandemic struck, and `PyCon Ghana 2022 <https://gh.pycon.org>`_ took place in October, and others followed.
+DjangoCon Africa
+----------------
 
-The first African DjangoCon should have taken place in October 2020, but has had to wait until 2023: `DjangoCon Africa <https://2023.djangocon.africa>`_, Zanzibar.
+DjangoCon Africa, planned for 2020, was delayed by the pandemic. The first edition took place in `Zanzibar (2023) <https://2023.djangocon.africa>`_ and the next was in `Arusha (2025) <https://2025.djangocon.africa>`_
 
-And more will follow!
+
+UbuCons in Africa
+-----------------
+
+Recent UbuCons have taken place in Cameroon, Kenya and Tanzania (sometimes co-located with Python conferences, where there is a natural affinity).
