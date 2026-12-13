@@ -48,7 +48,7 @@ Maybe that's the most concrete marker of success, because a company doesn't choo
 
 I'm especially proud of the team I hired and built: people from every part of the world, from all kinds of professional and academic backgrounds, who keep finding new ways to surprise me with their ambition and imagination.
 
-They surprise other people too. I have lost count of the times an engineering manager with a technical author embedded in their team has said to me, with wonder, something like "I knew it was going to help us to have an author on the team, but we weren't expecting it to make that much difference."
+They surprise other people too. I have lost count of the times an engineering manager with a technical author embedded in their team has said to me, with some wonder, something like "I knew it was going to help us to have an author on the team, but we weren't expecting it to make *that* much difference."
 
 
 Standards
