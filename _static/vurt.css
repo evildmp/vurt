@@ -276,6 +276,22 @@ article .sidebar { font-family: var(--font-stack--secondary); font-size: 95%; }
   article .sidebar > :first-child {
     margin-top: 0;
   }
+
+  /* A class that pulls any element into the left aside column,
+     like the sidebar directive does. Apply via e.g. :class: aside
+     on an image, figure, or container. */
+  article .aside {
+    position: absolute;
+    left: 0;
+    text-align: right;
+    width: 13rem; /* $aside-width */
+    background-color: transparent;
+    border: none;
+    padding: 0;
+  }
+  article .aside > :first-child {
+    margin-top: 0;
+  }
 }
 
 @media (min-width: 94rem) {
@@ -441,3 +457,9 @@ span:target ~ h5:first-of-type .headerlink,
 span:target ~ h6:first-of-type .headerlink {
   visibility: visible;
 }
+
+
+.table-list { display: grid; grid-template-columns: repeat(2, 1fr); }
+.table-list > dt { grid-row: 1; font-weight: bold; }
+.table-list > dd { grid-row: 2; margin: 0; }
+.table-list > dd > ul { list-style: none; padding: 0; margin: 0; }
