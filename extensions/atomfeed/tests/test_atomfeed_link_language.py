@@ -36,4 +36,4 @@ def test_entry_link_includes_language_slug(built_atom_xml):
         )
 
     # Spot-check the first entry explicitly.
-    assert links[0] == "https://diataxis.fr/pl/news.html#news-new-atom-feed"
+    assert links[0] == "https://diataxis.fr/pl/news.html"

@@ -410,8 +410,12 @@ def build_feed(app):
     ET.SubElement(
         feed, _atom("link"), rel="self", href=absolute_url(base_url, f"{lang_prefix}atom.xml")
     )
+    feed_source_uri = app.builder.get_target_uri(feed_source_doc)
     ET.SubElement(
-        feed, _atom("link"), rel="alternate", href=absolute_url(base_url, f"{lang_prefix}{feed_source_doc}.html")
+        feed,
+        _atom("link"),
+        rel="alternate",
+        href=absolute_url(base_url, f"{lang_prefix}{feed_source_uri}"),
     )
     ET.SubElement(feed, _atom("id")).text = tag_uri(
         base_url, language, _FEED_TAG_DATE, "feed"
@@ -426,7 +430,7 @@ def build_feed(app):
     ET.SubElement(author_el, _atom("name")).text = feed_author
 
     for entry in entries:
-        page = f"{lang_prefix}{entry['docname']}.html"
+        page = f"{lang_prefix}{app.builder.get_target_uri(entry['docname'])}"
         anchor = f"news-{entry['slug']}" if entry.get("in_feed") else None
         link = absolute_url(base_url, page, anchor)
         eid = tag_uri(base_url, language, entry["date"], entry["slug"])
