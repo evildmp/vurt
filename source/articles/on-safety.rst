@@ -3,6 +3,11 @@
 A perspective on attendee safety at Python community events
 ============================================================
 
+..  news-item:: A perspective on attendee safety at Python community events
+    :date: 2023-10-05
+
+    A perspective on attendee safety, funding, and inclusion at African Python community events.
+
 *5th October 2023*
 
 --------------

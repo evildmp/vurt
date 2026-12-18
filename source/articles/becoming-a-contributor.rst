@@ -1,6 +1,11 @@
 Finding your way into open-source software contribution
 ========================================================
 
+..  news-item:: Finding your way into open-source software contribution
+    :date: 2023-08-19
+
+    How to get started contributing to open-source software projects.
+
 *19th August 2023*
 
 --------------

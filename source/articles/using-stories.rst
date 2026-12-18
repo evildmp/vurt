@@ -3,6 +3,11 @@
 How to use stories in interviews
 ===================================
 
+..  news-item:: How to use stories in interviews
+    :date: 2022-07-29
+
+    How to use stories in interviews to reveal strengths, experience, and character rather than merely asserting them.
+
 *29th July 2022*
 
 --------------

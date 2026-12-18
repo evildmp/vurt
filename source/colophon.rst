@@ -4,6 +4,8 @@ Colophon
 This website is built with reStructuredText and Sphinx. It uses a modified version of `Pradyun
 Gedam's Furo theme <https://pradyunsg.me/furo/>`_.
 
+* `Atom feed </atom.xml>`_
+
 Colours
 -------
 

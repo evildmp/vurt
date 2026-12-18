@@ -1,6 +1,11 @@
 Twelve principles of documentation
 ==================================
 
+..  news-item:: Twelve principles of documentation
+    :date: 2022-07-29
+
+    Three general principles and nine specific principles of software documentation.
+
 *29th July 2022*
 
 --------------
@@ -107,10 +112,3 @@ and it can be, but never in documentation. There are other ways to publish such 
 
 Well-considered links within and between documentation form a powerful network of knowledge, in
 which all the parts help sustain the others. Take every opportunity to build this network.
-
-
-
-
-
-
-

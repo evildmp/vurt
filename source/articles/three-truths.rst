@@ -4,6 +4,11 @@
 Three badly-understood truths about applying for jobs
 ==========================================================
 
+..  news-item:: Three badly-understood truths about applying for jobs
+    :date: 2024-08-24
+
+    Three misunderstandings about applying for jobs, and how framing the candidate-employer relationship shapes the outcome.
+
 *24th August 2024*
 
 --------------

@@ -2,6 +2,11 @@
 Why I am leaving Canonical
 ==========================
 
+..  news-item:: Why I am leaving Canonical
+    :date: 2026-12-13
+
+    My last day at Canonical will be 31st December 2026.
+
 *13th December 2026*
 
 My last day at Canonical will be 31st December 2026.

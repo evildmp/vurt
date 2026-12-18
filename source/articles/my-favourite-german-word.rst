@@ -8,6 +8,11 @@
 My favourite German word
 ========================
 
+..  news-item:: My favourite German word
+    :date: 2025-06-30
+
+    If creators of documentation sacrifice its human purpose so LLMs can slurp it up and regurgitate it on demand, they have accepted values from a dystopian horror story.
+
 
 *30th June 2025*
 

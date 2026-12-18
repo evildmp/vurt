@@ -4,6 +4,11 @@
 Twelve rules for job applications and interviews
 ================================================
 
+..  news-item:: Twelve rules for job applications and interviews
+    :date: 2024-08-24
+
+    Twelve practical rules to help job candidates improve their applications and interview performance.
+
 *24th August 2024*
 
 --------------

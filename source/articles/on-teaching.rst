@@ -4,6 +4,11 @@
 On teaching
 ========================
 
+..  news-item:: On teaching
+    :date: 2025-06-01
+
+    Why you cannot teach someone directly, and can only provide a learning experience.
+
 *1st June 2025*
 
 -----------
