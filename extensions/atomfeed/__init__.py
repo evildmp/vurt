@@ -225,23 +225,14 @@ class NewsItemDirective(Directive):
         else:
             body_nodes = []
 
-        # Emit a <section class="news-item" id="news-<slug>"> wrapper as raw
-        # HTML so the id lives on the section (not the heading) and the
-        # heading is always <h2> regardless of nesting depth. Using raw HTML
-        # for the wrapper avoids incrementing docutils' section_level counter,
-        # which would otherwise corrupt the level of any real heading that
-        # follows the directive.
         node = news_item()
         node["date"] = date
         node["title"] = title
         node["slug"] = slug
-        node["body_nodes"] = body_nodes  # emitted as siblings below for the page;
-        # stashed here so the feed can re-render them at build-finished.
+        node["in_feed"] = False
+        node["body_nodes"] = body_nodes  # stashed here for atom.xml and news-feed.
 
-        return [
-            *_render_news_item_nodes(title, date, slug, body_nodes),
-            node,
-        ]
+        return [node]
 
 
 class NewsFeedDirective(Directive):
@@ -255,6 +246,7 @@ class NewsFeedDirective(Directive):
             # Keep only the news_item metadata nodes; their rendered output
             # will be emitted in date-sorted order when news_feed is resolved.
             for item_node in container.traverse(news_item):
+                item_node["in_feed"] = True
                 feed_node += item_node
         return [feed_node]
 
@@ -310,6 +302,7 @@ def collect_entries(app, doctree):
                 "date": node["date"],
                 "title": node["title"],
                 "slug": node["slug"],
+                "in_feed": node.get("in_feed", False),
                 "body_nodes": node["body_nodes"],
             }
         )
@@ -333,7 +326,11 @@ def resolve_news_feeds(app, doctree, fromdocname):
             href = None
             if entry["docname"] != fromdocname:
                 rel_uri = app.builder.get_relative_uri(fromdocname, entry["docname"])
-                href = f"{rel_uri}#news-{entry['slug']}"
+                href = (
+                    f"{rel_uri}#news-{entry['slug']}"
+                    if entry.get("in_feed")
+                    else rel_uri
+                )
             body_copies = [copy.deepcopy(n) for n in entry["body_nodes"]]
             rendered.extend(
                 _render_news_item_nodes(
@@ -430,7 +427,7 @@ def build_feed(app):
 
     for entry in entries:
         page = f"{lang_prefix}{entry['docname']}.html"
-        anchor = f"news-{entry['slug']}"
+        anchor = f"news-{entry['slug']}" if entry.get("in_feed") else None
         link = absolute_url(base_url, page, anchor)
         eid = tag_uri(base_url, language, entry["date"], entry["slug"])
 
