@@ -1,10 +1,15 @@
+import os
+import sys
+
+sys.path.insert(0, os.path.abspath("../extensions"))
+
 html_title = full_title = project = 'Daniele Procida'
 copyright = 'Daniele Procida'
 author = 'Daniele Procida'
 
 
 # General configuration
-extensions = ["sphinx_design"]
+extensions = ["sphinx_design", "atomfeed"]
 
 templates_path = ['../_templates']
 
@@ -38,3 +43,8 @@ html_css_files = [
 ]
 
 spelling_lang = tokenizer_lang = "en_GB"
+
+# Atom feed configuration
+atom_feed_base_url = "https://vurt.org"
+atom_feed_source = "articles/index"
+atom_feed_author = author
